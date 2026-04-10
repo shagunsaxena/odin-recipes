@@ -1,0 +1,32 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            margin: 0;
+            padding: 20px;
+        }
+        .page-title {
+            text-align: center;
+            color: #333;
+        }
+        .recipe {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .link {
+            text-decoration: none;
+            color: #007BFF;
+            font-size: 18px;
+        }
+        .link:hover {
+            text-decoration: underline;
+        }
+
+    h1 {
+        color: #333;
+        font-size: 40px;
+        text-decoration: underline;
+    }
